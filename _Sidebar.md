@@ -15,5 +15,6 @@
 
 - [DB Schema](./DB-Schema)
 - [API Document](./API-Document)
+- [흐름도(spring - flask)](./stof)
 
 ## [Final App View](./Final-App-View)
