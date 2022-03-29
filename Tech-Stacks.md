@@ -6,6 +6,7 @@
 - React
 - styled-components
 - React Router
+- Recoil
 - Axios
 
 ## 백엔드
