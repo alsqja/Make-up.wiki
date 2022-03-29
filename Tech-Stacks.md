@@ -11,4 +11,21 @@
 
 ## 백엔드
 
-- 
+- Spring boot
+- Java
+- WebClient
+- JWT
+- Nginx
+- AWS
+  - S3
+  - Presigned Url
+  - EC2
+  - RDS
+- JPA
+
+## ML 서버
+
+- Flask
+- Pytorch
+- Python
+- GAN
