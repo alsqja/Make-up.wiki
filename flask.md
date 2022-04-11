@@ -1,1 +1,3 @@
-<img alt="image" src="https://user-images.githubusercontent.com/67318267/160533397-20916e25-d467-419b-9226-8d763dc7ee53.png">
+
+![그림1](https://user-images.githubusercontent.com/22286954/162681720-768ff24a-cf6d-4ed9-b0f6-2863a6c931d7.jpg)
+
