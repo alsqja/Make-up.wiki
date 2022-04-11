@@ -29,3 +29,6 @@
 - Pytorch
 - Python
 - GAN
+- AWS
+  - S3
+- webclient
